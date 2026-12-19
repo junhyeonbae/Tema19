@@ -1,0 +1,40 @@
+{
+  "n_per_route": 20,
+  "hidden": 256,
+  "depth": 2,
+  "lr": 0.0003,
+  "batch_size": 256,
+  "steps": 20000,
+  "lr_schedule": "cosine",
+  "target_polyak": 0.005,
+  "rho": 0.01,
+  "log_every": 500,
+  "n_eval_episodes": 1000,
+  "heldout_per_route": 500,
+  "heldout_seed": 10000,
+  "sharp_rhos": [
+    0.01,
+    0.05,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "sharp_main_rho": 0.05,
+  "sharp_n_random": 64,
+  "sharp_dir_seed": 777,
+  "sharp_tau": 0.7,
+  "ps": [
+    0.45
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "methods": [
+    "expectileTD_sam"
+  ],
+  "sharpness_protocol": "held-out batch: make_dataset(p, heldout_per_route, heldout_seed, Bernoulli outcomes); common frozen target y = r + (1-done) V*_0.7(s') with V* the analytic tau=0.7 expectile fixed point; loss = tau=0.7 expectile loss; sam1: theta + rho g/||g|| (g = held-out grad); rand: mean over sharp_n_random Gaussian directions with global L2 norm rho, same directions for every model"
+}

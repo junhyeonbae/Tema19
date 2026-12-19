@@ -1,0 +1,46 @@
+{
+  "p": 0.45,
+  "tau": 0.7,
+  "rho_train": 0.05,
+  "methods": [
+    "adam",
+    "sam",
+    "up"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "eval_dtype": "float64",
+  "lanczos": {
+    "iterations": [
+      20,
+      40,
+      80
+    ],
+    "start_seeds": [
+      1000,
+      1001
+    ],
+    "reorthogonalisation": "full, twice",
+    "reported": "max over starts at m=80"
+  },
+  "fd_rhos": [
+    0.0001,
+    0.001,
+    0.01,
+    0.05
+  ],
+  "onestep_rho": 0.05,
+  "surface": {
+    "seed": 0,
+    "direction_seed": 2024,
+    "range": 40.0,
+    "n": 41,
+    "directions": "two Gaussian vectors, Gram-Schmidt, unit global L2 norm, shared by models"
+  },
+  "frozen_loss": "held-out batch (heldout_per_route, heldout_seed from experiment.default_config), y = r + (1-done) V*_0.7(s'), tau=0.7 expectile loss"
+}

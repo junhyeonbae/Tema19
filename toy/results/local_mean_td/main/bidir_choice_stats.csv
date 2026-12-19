@@ -1,0 +1,11 @@
+cond,objective,optimizer,seed,frac_minus,frac_zero,frac_plus,n_exact_ties,n_zero_norm
+main_p033_L10,local_mean,bidir,0,0.4348,0.0,0.5652,0,0
+main_p033_L10,local_mean,bidir,1,0.43615,0.0,0.56385,0,0
+main_p033_L10,local_mean,bidir,2,0.4308,0.0,0.5692,0,0
+main_p033_L10,local_mean,bidir,3,0.43395,0.0,0.56605,0,0
+main_p033_L10,local_mean,bidir,4,0.4322,0.0,0.5678,0,0
+fav_p080_L10,local_mean,bidir,0,0.4401,0.0,0.5599,0,0
+fav_p080_L10,local_mean,bidir,1,0.44495,0.0,0.55505,0,0
+fav_p080_L10,local_mean,bidir,2,0.4349,0.0,0.5651,0,0
+fav_p080_L10,local_mean,bidir,3,0.4421,0.0,0.5579,0,0
+fav_p080_L10,local_mean,bidir,4,0.439,0.0,0.561,0,0

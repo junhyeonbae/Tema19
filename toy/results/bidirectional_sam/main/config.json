@@ -1,0 +1,53 @@
+{
+  "n_per_route": 100,
+  "hidden": 256,
+  "depth": 2,
+  "lr": 0.0003,
+  "batch_size": 256,
+  "steps": 20000,
+  "lr_schedule": "cosine",
+  "target_polyak": 0.005,
+  "rho": 0.05,
+  "log_every": 500,
+  "n_eval_episodes": 1000,
+  "heldout_per_route": 500,
+  "heldout_seed": 10000,
+  "sharp_rhos": [
+    0.01,
+    0.05,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "sharp_main_rho": 0.05,
+  "sharp_n_random": 64,
+  "sharp_dir_seed": 777,
+  "sharp_tau": 0.7,
+  "tau": 0.7,
+  "conditions": {
+    "main_p033_L10": [
+      0.33,
+      10
+    ],
+    "fav_p080_L10": [
+      0.8,
+      10
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tie_priority_in_rho_units": [
+    0.0,
+    -1.0,
+    1.0
+  ],
+  "norm_eps": 1e-12,
+  "rho_eval": 0.05,
+  "baseline_checkpoints": "results/gap_direction/main/checkpoints",
+  "method": "bidirectional 3-point perturbation: max of L_B over theta + a d_R, a in {-rho,0,+rho}"
+}

@@ -1,0 +1,111 @@
+{
+  "dataset": "~/.ogbench/data/antmaze-teleport-navigate-v0.npz",
+  "n_transitions": 1001000,
+  "jump_threshold": 1.0,
+  "n_jumps": 752,
+  "normal_step_quantiles": {
+    "0.5": 0.12895387411117554,
+    "0.99": 0.2689301371574402,
+    "1.0": 0.3666345477104187
+  },
+  "jump_size_min": 2.271768808364868,
+  "jump_size_max": 37.48964309692383,
+  "entrance_clusters": [
+    {
+      "centroid": [
+        19.931758880615234,
+        11.53991985321045
+      ],
+      "n": 309
+    },
+    {
+      "centroid": [
+        0.1100725457072258,
+        16.675884246826172
+      ],
+      "n": 443
+    }
+  ],
+  "exit_clusters": [
+    {
+      "centroid": [
+        -0.009143664501607418,
+        19.984560012817383
+      ],
+      "n": 246
+    },
+    {
+      "centroid": [
+        35.9924430847168,
+        19.957984924316406
+      ],
+      "n": 259
+    },
+    {
+      "centroid": [
+        23.997478485107422,
+        -0.03807693347334862
+      ],
+      "n": 247
+    }
+  ],
+  "entrance_by_exit_counts": [
+    [
+      107,
+      107,
+      95
+    ],
+    [
+      139,
+      152,
+      152
+    ]
+  ],
+  "distinct_exits_per_entrance": [
+    3,
+    3
+  ],
+  "validation": {
+    "true_in_xy": [
+      [
+        20.0,
+        12.0
+      ],
+      [
+        0.0,
+        16.0
+      ]
+    ],
+    "true_out_xy": [
+      [
+        24.0,
+        0.0
+      ],
+      [
+        0.0,
+        20.0
+      ],
+      [
+        36.0,
+        20.0
+      ]
+    ],
+    "max_pre_jump_dist_to_true_entrance": 1.4986056067912599,
+    "frac_pre_within_trigger_radius": 1.0,
+    "max_post_jump_dist_to_true_exit": 0.298821988297689,
+    "entrance_centroid_to_true": [
+      0.4651135257598734,
+      0.6847886392356776
+    ],
+    "exit_centroid_to_true": [
+      0.01794435300358691,
+      0.042689267425145866,
+      0.0381603314986559
+    ]
+  },
+  "n_preservation_pool": 921449,
+  "preservation_window": 25,
+  "n_goal_pool": 20000,
+  "pool_seed": 12345,
+  "n_diag": 256
+}

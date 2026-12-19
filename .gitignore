@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+*.pkl
+*.pt
+*.npz
+*.log
+ogbench_hiql/probes/
+ogbench_hiql/results_repro/
+toy/results/**/checkpoints/
+.DS_Store

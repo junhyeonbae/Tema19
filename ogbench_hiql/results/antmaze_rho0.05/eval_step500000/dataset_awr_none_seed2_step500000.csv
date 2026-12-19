@@ -1,0 +1,2 @@
+mode,seed,rho,step,n_tuples,n_with_jump,mean_w_jump,mean_w_nojump,clip_frac_jump,clip_frac_nojump,mean_adv_jump,mean_adv_nojump,weight_share_jump
+none,2,0.0,500000,50000,815,66.87532043457031,63.683807373046875,0.6539877300613497,0.6135610450340551,3.6238174438476562,4.007089138031006,0.017102904617786407

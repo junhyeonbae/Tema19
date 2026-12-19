@@ -1,0 +1,111 @@
+{
+  "dataset": "~/.ogbench/data/pointmaze-teleport-navigate-v0.npz",
+  "n_transitions": 1001000,
+  "jump_threshold": 1.0,
+  "n_jumps": 1024,
+  "normal_step_quantiles": {
+    "0.5": 0.2022382616996765,
+    "0.99": 0.2828432619571686,
+    "1.0": 0.29300904273986816
+  },
+  "jump_size_min": 2.3210577964782715,
+  "jump_size_max": 37.01319885253906,
+  "entrance_clusters": [
+    {
+      "centroid": [
+        0.19127850234508514,
+        16.578659057617188
+      ],
+      "n": 617
+    },
+    {
+      "centroid": [
+        20.216245651245117,
+        11.239614486694336
+      ],
+      "n": 407
+    }
+  ],
+  "exit_clusters": [
+    {
+      "centroid": [
+        -0.001444773399271071,
+        19.89447021484375
+      ],
+      "n": 334
+    },
+    {
+      "centroid": [
+        35.99707794189453,
+        19.8531494140625
+      ],
+      "n": 325
+    },
+    {
+      "centroid": [
+        24.00286865234375,
+        0.005003862548619509
+      ],
+      "n": 365
+    }
+  ],
+  "entrance_by_exit_counts": [
+    [
+      199,
+      188,
+      230
+    ],
+    [
+      135,
+      137,
+      135
+    ]
+  ],
+  "distinct_exits_per_entrance": [
+    3,
+    3
+  ],
+  "validation": {
+    "true_in_xy": [
+      [
+        20.0,
+        12.0
+      ],
+      [
+        0.0,
+        16.0
+      ]
+    ],
+    "true_out_xy": [
+      [
+        24.0,
+        0.0
+      ],
+      [
+        0.0,
+        20.0
+      ],
+      [
+        36.0,
+        20.0
+      ]
+    ],
+    "max_pre_jump_dist_to_true_entrance": 1.499735946786796,
+    "frac_pre_within_trigger_radius": 1.0,
+    "max_post_jump_dist_to_true_exit": 0.2828437914339409,
+    "entrance_centroid_to_true": [
+      0.609453665524944,
+      0.7905367230733453
+    ],
+    "exit_centroid_to_true": [
+      0.10553967465033955,
+      0.14687965486669285,
+      0.005767825125190542
+    ]
+  },
+  "n_preservation_pool": 912238,
+  "preservation_window": 25,
+  "n_goal_pool": 20000,
+  "pool_seed": 12345,
+  "n_diag": 256
+}

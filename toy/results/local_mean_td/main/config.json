@@ -1,0 +1,59 @@
+{
+  "n_per_route": 100,
+  "hidden": 256,
+  "depth": 2,
+  "lr": 0.0003,
+  "batch_size": 256,
+  "steps": 20000,
+  "lr_schedule": "cosine",
+  "target_polyak": 0.005,
+  "rho": 0.05,
+  "log_every": 500,
+  "n_eval_episodes": 1000,
+  "heldout_per_route": 500,
+  "heldout_seed": 10000,
+  "sharp_rhos": [
+    0.01,
+    0.05,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "sharp_main_rho": 0.05,
+  "sharp_n_random": 64,
+  "sharp_dir_seed": 777,
+  "sharp_tau": 0.7,
+  "conditions": {
+    "main_p033_L10": [
+      0.33,
+      10
+    ],
+    "fav_p080_L10": [
+      0.8,
+      10
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "rho_train": 0.05,
+  "rho_eval": 0.05,
+  "tie_priority_in_rho_units": [
+    0.0,
+    -1.0,
+    1.0
+  ],
+  "objective_local_mean": "tau=0.5 for transitions whose current state is R, 0.7 elsewhere",
+  "reused": {
+    "expectile+adam": "results/gap_direction/main/checkpoints/{cond}_adam_rho0.0_seed{seed}.pt",
+    "expectile+bidir": "results/bidirectional_sam/main/checkpoints/{cond}_bidir_rho0.05_seed{seed}.pt"
+  },
+  "eval_losses": {
+    "A": "all tau=0.7, target from all-expectile fixed point",
+    "B": "tau=0.5 at R / 0.7 elsewhere, target from mixed fixed point"
+  }
+}

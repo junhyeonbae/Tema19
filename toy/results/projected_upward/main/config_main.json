@@ -1,0 +1,283 @@
+{
+  "n_per_route": 100,
+  "hidden": 256,
+  "depth": 2,
+  "lr": 0.0003,
+  "batch_size": 256,
+  "steps": 20000,
+  "lr_schedule": "cosine",
+  "target_polyak": 0.005,
+  "rho": 0.05,
+  "log_every": 500,
+  "n_eval_episodes": 1000,
+  "heldout_per_route": 500,
+  "heldout_seed": 10000,
+  "sharp_rhos": [
+    0.01,
+    0.05,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "sharp_main_rho": 0.05,
+  "sharp_n_random": 64,
+  "sharp_dir_seed": 777,
+  "sharp_tau": 0.7,
+  "stage": "main",
+  "rho_eval": 0.05,
+  "tau": 0.7,
+  "rtol_rank": 1e-06,
+  "skip_rtol": 1e-06,
+  "conditions": {
+    "main_p033_L10": [
+      0.33,
+      10
+    ],
+    "fav_p080_L10": [
+      0.8,
+      10
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "S_det": {
+    "main_p033_L10": [
+      "D",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8"
+    ],
+    "fav_p080_L10": [
+      "D",
+      "d1",
+      "d2",
+      "d3",
+      "d4",
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8"
+    ]
+  },
+  "excluded_from_S_det": [
+    "S",
+    "R",
+    "G"
+  ],
+  "reused_checkpoints": {
+    "adam": "results/gap_direction/main/checkpoints/{cond}_adam_rho0.0_seed{seed}.pt",
+    "sam": "results/gap_direction/main/checkpoints/{cond}_sam_rho0.05_seed{seed}.pt",
+    "up": "results/gap_direction/main/checkpoints/{cond}_up_rho0.05_seed{seed}.pt",
+    "gap": "results/gap_direction/main/checkpoints/{cond}_gap_rho0.05_seed{seed}.pt"
+  },
+  "pos_tie_rule": "origin",
+  "matched_rule": "radius_t = rho * ||g_R|| / ||u|| (g_R^T eps = Upward's)",
+  "jobs": [
+    [
+      "main_p033_L10",
+      "up",
+      0
+    ],
+    [
+      "main_p033_L10",
+      "up",
+      1
+    ],
+    [
+      "main_p033_L10",
+      "up",
+      2
+    ],
+    [
+      "main_p033_L10",
+      "up",
+      3
+    ],
+    [
+      "main_p033_L10",
+      "up",
+      4
+    ],
+    [
+      "main_p033_L10",
+      "pup",
+      0
+    ],
+    [
+      "main_p033_L10",
+      "pup",
+      1
+    ],
+    [
+      "main_p033_L10",
+      "pup",
+      2
+    ],
+    [
+      "main_p033_L10",
+      "pup",
+      3
+    ],
+    [
+      "main_p033_L10",
+      "pup",
+      4
+    ],
+    [
+      "fav_p080_L10",
+      "up",
+      0
+    ],
+    [
+      "fav_p080_L10",
+      "up",
+      1
+    ],
+    [
+      "fav_p080_L10",
+      "up",
+      2
+    ],
+    [
+      "fav_p080_L10",
+      "up",
+      3
+    ],
+    [
+      "fav_p080_L10",
+      "up",
+      4
+    ],
+    [
+      "fav_p080_L10",
+      "pup",
+      0
+    ],
+    [
+      "fav_p080_L10",
+      "pup",
+      1
+    ],
+    [
+      "fav_p080_L10",
+      "pup",
+      2
+    ],
+    [
+      "fav_p080_L10",
+      "pup",
+      3
+    ],
+    [
+      "fav_p080_L10",
+      "pup",
+      4
+    ],
+    [
+      "main_p033_L10",
+      "pos",
+      0
+    ],
+    [
+      "main_p033_L10",
+      "pos",
+      1
+    ],
+    [
+      "main_p033_L10",
+      "pos",
+      2
+    ],
+    [
+      "main_p033_L10",
+      "pos",
+      3
+    ],
+    [
+      "main_p033_L10",
+      "pos",
+      4
+    ]
+  ],
+  "diag_steps": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60,
+    70,
+    80,
+    90,
+    100,
+    110,
+    120,
+    130,
+    140,
+    150,
+    160,
+    170,
+    180,
+    190,
+    200,
+    500,
+    1000,
+    1500,
+    2000,
+    2500,
+    3000,
+    3500,
+    4000,
+    4500,
+    5000,
+    5500,
+    6000,
+    6500,
+    7000,
+    7500,
+    8000,
+    8500,
+    9000,
+    9500,
+    10000,
+    10500,
+    11000,
+    11500,
+    12000,
+    12500,
+    13000,
+    13500,
+    14000,
+    14500,
+    15000,
+    15500,
+    16000,
+    16500,
+    17000,
+    17500,
+    18000,
+    18500,
+    19000,
+    19500,
+    19999
+  ]
+}
